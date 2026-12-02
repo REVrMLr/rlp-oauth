@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <title>Reventa Local Pro · Conexión con Mercado Libre</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <main class="card">
+    <div id="icono" class="icono">⏳</div>
+    <h1 id="titulo">Conectando con Reventa Local Pro…</h1>
+    <p id="texto">Estamos devolviendo la autorización a la aplicación instalada en tu computadora.</p>
+
+    <div id="acciones" hidden>
+      <a id="abrir" class="btn">Volver a Reventa Local Pro</a>
+    </div>
+
+    <details id="manual" hidden>
+      <summary>¿No se conectó? Copiá este enlace y pegalo en la app</summary>
+      <p class="chico">En Reventa Local Pro: Configuración → Mercado Libre → campo «Código de autorización» → Conectar.</p>
+      <textarea id="enlace" rows="3" readonly></textarea>
+      <button id="copiar" type="button" class="btn sec">Copiar</button>
+    </details>
+
+    <p class="pie">Esta página no guarda ni envía datos a ningún servidor: solo pasa la autorización a la app
+      que corre en tu propia computadora (127.0.0.1). La autorización caduca en minutos y solo la puede usar tu app.</p>
+  </main>
+  <script src="retorno.js"></script>
+</body>
+</html>

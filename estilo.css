@@ -1,0 +1,27 @@
+[hidden] { display: none !important; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: #0e1116; color: #e8edf2;
+  display: grid; place-items: center; min-height: 100vh; padding: 20px; box-sizing: border-box;
+}
+.card {
+  max-width: 540px; width: 100%; background: #161b22; border: 1px solid #2a3340;
+  border-radius: 14px; padding: 28px; text-align: center; box-shadow: 0 10px 30px rgba(0, 0, 0, .45);
+}
+.icono { font-size: 42px; line-height: 1; margin-bottom: 8px; }
+h1 { font-size: 21px; margin: 6px 0 10px; }
+p { color: #aab4c0; line-height: 1.55; }
+.btn {
+  display: inline-block; background: #3987e5; color: #fff; border: 0; border-radius: 8px;
+  padding: 10px 18px; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; margin: 6px 0;
+}
+.btn.sec { background: #232b36; border: 1px solid #3a4554; }
+details { text-align: left; margin-top: 16px; background: #1c222b; border-radius: 10px; padding: 10px 14px; }
+summary { cursor: pointer; font-weight: 600; }
+textarea {
+  width: 100%; box-sizing: border-box; background: #0e1116; color: #e8edf2; border: 1px solid #3a4554;
+  border-radius: 8px; padding: 8px; font-family: Consolas, monospace; font-size: 12px; resize: none;
+}
+.chico { font-size: 13px; }
+.pie { font-size: 12px; color: #7c8794; margin-top: 18px; }
